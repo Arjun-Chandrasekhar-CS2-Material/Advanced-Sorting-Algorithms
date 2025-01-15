@@ -1,35 +1,36 @@
 package sorting;
 
 /**
- * BasicSorting class provides method signatures for implementing different sorting algorithms.
+ * AdvancedSorting class provides method signatures for implementing advanced sorting algorithms.
+ * Students are expected to complete the implementations for quicksort, mergesort, and radix sort.
  */
-public class BasicSorting {
+public class AdvancedSorting {
 
     /**
-     * Sorts the input array using the selection sort algorithm.
+     * Sorts the input array using the quicksort algorithm.
      *
      * @param arr the array to be sorted
      */
-    public static void selectionSort(int[] arr) {
-        // TODO: Implement selection sort algorithm
+    public static void quickSort(int[] arr) {
+        // TODO: Implement quicksort algorithm
     }
 
     /**
-     * Sorts the input array using the insertion sort algorithm.
+     * Sorts the input array using the mergesort algorithm.
      *
      * @param arr the array to be sorted
      */
-    public static void insertionSort(int[] arr) {
-        // TODO: Implement insertion sort algorithm
+    public static void mergeSort(int[] arr) {
+        // TODO: Implement mergesort algorithm
     }
 
     /**
-     * Sorts the input array using the shell sort algorithm.
+     * Sorts the input array using the radix sort algorithm.
      *
      * @param arr the array to be sorted
      */
-    public static void shellSort(int[] arr) {
-        // TODO: Implement shell sort algorithm
+    public static void radixSort(int[] arr) {
+        // TODO: Implement radix sort algorithm
     }
 
     /**
@@ -45,9 +46,9 @@ public class BasicSorting {
         printArray(sampleArray);
 
         // TODO: Uncomment and test each sorting algorithm after implementation
-        // selectionSort(sampleArray);
-        // insertionSort(sampleArray);
-        // shellSort(sampleArray);
+        // quickSort(sampleArray);
+        // mergeSort(sampleArray);
+        // radixSort(sampleArray);
     }
 
     /**
