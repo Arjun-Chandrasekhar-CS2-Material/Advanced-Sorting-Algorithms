@@ -2,7 +2,6 @@ package sorting;
 
 /**
  * AdvancedSorting class provides method signatures for implementing advanced sorting algorithms.
- * Students are expected to complete the implementations for quicksort, mergesort, and radix sort.
  */
 public class AdvancedSorting {
 
