@@ -20,7 +20,7 @@ test {
 
 jar {
     manifest {
-        attributes 'Main-Class': 'sorting.BasicSorting'
+        attributes 'Main-Class': 'sorting.AdvancedSorting'
     }
-    archiveFileName="CS2Lab-BasicSorting.jar"
+    archiveFileName="CS2Lab-AdvancedSorting.jar"
 }

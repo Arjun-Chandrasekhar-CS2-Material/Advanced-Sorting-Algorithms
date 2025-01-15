@@ -1,9 +1,9 @@
-# Basic Sorting Algorithms
-We will be exploring some basic sorting algorithms. These are by no means "basic" in the sense that they are easy to write; rather, they are less efficient than some other sorting algorithms.
+# Advanced Sorting Algorithms
+We will be exploring some more advanced sorting algorithms. These algorithms run significantly faster than the ones we implemented previously.
 
 ## Code to Write
 
-Fill in the methods in `BasicSorting.java`. Refer to the textbook for the pseudocode for each sorting algorithm.
+Fill in the methods in `AdvancedSorting.java`. Refer to the textbook for the pseudocode for each sorting algorithm.
 
 ## Unit Testing
 
@@ -16,7 +16,7 @@ gradle test
 
 Sometimes a test won't pass, and you don't understand why. In these situations, it can be helpful to run the code without testing it.
 Perhaps you want to add print statements to the code that output the values of variables for the sake of troubleshooting. There is a
-`main` method inside of the class `BasicSorting.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
+`main` method inside of the class `AdvancedSorting.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
 ```
 bash run.bash
 ```

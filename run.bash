@@ -1,2 +1,2 @@
 gradle build -x test
-java -jar build/libs/CS2Lab-BasicSorting.jar
+java -jar build/libs/CS2Lab-AdvancedSorting.jar
