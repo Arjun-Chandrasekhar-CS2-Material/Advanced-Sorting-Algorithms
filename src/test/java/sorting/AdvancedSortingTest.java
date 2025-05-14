@@ -89,15 +89,19 @@ public class AdvancedSortingTest {
         int[] sortedArray = {1, 2, 3, 4, 5, 6, 7};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
 
-        AdvancedSorting.quickSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] arr1 = Arrays.copyOf(sortedArray, sortedArray.length);
+        AdvancedSorting.quickSort(arr1);
+        assertArrayEquals(expected, arr1);
 
-        AdvancedSorting.mergeSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] arr2 = Arrays.copyOf(sortedArray, sortedArray.length);
+        AdvancedSorting.mergeSort(arr2);
+        assertArrayEquals(expected, arr2);
 
-        AdvancedSorting.radixSort(Arrays.copyOf(sortedArray, sortedArray.length));
-        assertArrayEquals(expected, sortedArray);
+        int[] arr3 = Arrays.copyOf(sortedArray, sortedArray.length);
+        AdvancedSorting.radixSort(arr3);
+        assertArrayEquals(expected, arr3);
     }
+
 
     /**
      * Utility test for reverse sorted arrays.
@@ -107,13 +111,17 @@ public class AdvancedSortingTest {
         int[] reverseSortedArray = {7, 6, 5, 4, 3, 2, 1};
         int[] expected = {1, 2, 3, 4, 5, 6, 7};
 
-        AdvancedSorting.quickSort(Arrays.copyOf(reverseSortedArray, reverseSortedArray.length));
-        assertArrayEquals(expected, reverseSortedArray);
+        int[] arr1 = Arrays.copyOf(reverseSortedArray, reverseSortedArray.length);
+        AdvancedSorting.quickSort(arr1);
+        assertArrayEquals(expected, arr1);
 
-        AdvancedSorting.mergeSort(Arrays.copyOf(reverseSortedArray, reverseSortedArray.length));
-        assertArrayEquals(expected, reverseSortedArray);
+        int[] arr2 = Arrays.copyOf(reverseSortedArray, reverseSortedArray.length);
+        AdvancedSorting.mergeSort(arr2);
+        assertArrayEquals(expected, arr2);
 
-        AdvancedSorting.radixSort(Arrays.copyOf(reverseSortedArray, reverseSortedArray.length));
-        assertArrayEquals(expected, reverseSortedArray);
+        int[] arr3 = Arrays.copyOf(reverseSortedArray, reverseSortedArray.length);
+        AdvancedSorting.radixSort(arr3);
+        assertArrayEquals(expected, arr3);
     }
+
 }
